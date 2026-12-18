@@ -1,4 +1,4 @@
-let arr_Fras = ['669', '668', '667', '666', '665', '664', '663', '662', '661', '660'];
+let arr_Fras = ['670', '669', '668', '667', '666', '665', '664', '663', '662', '661', '660'];
 let grid = document.getElementById('grid');
 let gridImg = document.getElementById('grid-img');
 let title = document.getElementById('title');

@@ -1,0 +1,634 @@
+[
+ {
+  "Sku": "24WWVKXZ7023",
+  "Name": "Ombre tulle dress "
+ },
+ {
+  "Sku": "25SWJF123011",
+  "Name": "Iridescent knit zip jacket "
+ },
+ {
+  "Sku": "25SWPWX72000",
+  "Name": "Satin cargo pants "
+ },
+ {
+  "Sku": "25WAXPD02000",
+  "Name": "LEATHER-EFFECT BAG "
+ },
+ {
+  "Sku": "25WMEW061001",
+  "Name": "Patchwork Jacket "
+ },
+ {
+  "Sku": "25WWDD135007",
+  "Name": "Straight jeans with inverted effect "
+ },
+ {
+  "Sku": "25WWPWX53035",
+  "Name": "Fluid cargo pants "
+ },
+ {
+  "Sku": "25WWPWXS4092",
+  "Name": "Balloon cargo pants "
+ },
+ {
+  "Sku": "25WWVK333028",
+  "Name": "Midi flocked dress "
+ },
+ {
+  "Sku": "26SARO018059",
+  "Name": "Gold chain belt "
+ },
+ {
+  "Sku": "26SAXD385053",
+  "Name": "Denim bag buckles "
+ },
+ {
+  "Sku": "26SAXPBQ2000",
+  "Name": "Small zalio bag "
+ },
+ {
+  "Sku": "26SAXPC62000",
+  "Name": "Medium zalio bag "
+ },
+ {
+  "Sku": "26SAXPC73000",
+  "Name": "Small bag lips "
+ },
+ {
+  "Sku": "26SAXPCH2000",
+  "Name": "Small butterfly bag "
+ },
+ {
+  "Sku": "26SMJF223022",
+  "Name": "Tie-dye sweater "
+ },
+ {
+  "Sku": "26SMTK241001",
+  "Name": "Patchwork T-shirt "
+ },
+ {
+  "Sku": "26SWDDXC5053",
+  "Name": "Regular embroidered denim pants "
+ },
+ {
+  "Sku": "26SWPKX16000",
+  "Name": "Long flocked trousers "
+ },
+ {
+  "Sku": "26SWPWX82000",
+  "Name": "Cargo Capri Pants "
+ },
+ {
+  "Sku": "26SWTKXA6000",
+  "Name": "Flocked zipper shirt "
+ },
+ {
+  "Sku": "26SWTKXH3193",
+  "Name": "Printed cat t-shirt "
+ },
+ {
+  "Sku": "26SWVKX05003",
+  "Name": "Flocked midi dress "
+ },
+ {
+  "Sku": "26SWVKX86000",
+  "Name": "Flocked midi dress "
+ },
+ {
+  "Sku": "26WAKY255031",
+  "Name": "Medium Multi-position Backpack nylon "
+ },
+ {
+  "Sku": "26WARO072004",
+  "Name": "Heart Chain Belt zalio "
+ },
+ {
+  "Sku": "26WAXD702070",
+  "Name": "medium vintage embroidered bag "
+ },
+ {
+  "Sku": "26WAXOX09019",
+  "Name": "medium fur bag M. C. Lacroix "
+ },
+ {
+  "Sku": "26WAXP082000",
+  "Name": "Medium Quilted Bag "
+ },
+ {
+  "Sku": "26WAXP553032",
+  "Name": "Large shopper bag "
+ },
+ {
+  "Sku": "26WAXPAX2000",
+  "Name": "Large bag with charms "
+ },
+ {
+  "Sku": "26WAXPBV6000",
+  "Name": "Medium Faux Leather Bag "
+ },
+ {
+  "Sku": "26WBSK011001",
+  "Name": "Printed sweatshirt with zipper "
+ },
+ {
+  "Sku": "26WBTK051001",
+  "Name": "Marvel™ comic print T-shirt "
+ },
+ {
+  "Sku": "26WGTK073067",
+  "Name": "Combined cats T-shirt "
+ },
+ {
+  "Sku": "26WGVKX12000",
+  "Name": "Printed Dress "
+ },
+ {
+  "Sku": "26WMCW288019",
+  "Name": "Striped shirt "
+ },
+ {
+  "Sku": "26WMCW316000",
+  "Name": "Printed Long-Sleeve Shirt "
+ },
+ {
+  "Sku": "26WMDD085053",
+  "Name": "PRINTED JEANS "
+ },
+ {
+  "Sku": "26WMEN024003",
+  "Name": "Camouflage Printed Jacket "
+ },
+ {
+  "Sku": "26WMEW035022",
+  "Name": "Printed Mickey™ jacket "
+ },
+ {
+  "Sku": "26WMEW041001",
+  "Name": "Patchwork print jacket "
+ },
+ {
+  "Sku": "26WMEW075000",
+  "Name": "Reversible Hooded Jacket "
+ },
+ {
+  "Sku": "26WMSK112000",
+  "Name": "Embroidered Hoodie "
+ },
+ {
+  "Sku": "26WMSK142006",
+  "Name": "Printed Cotton Hoodie "
+ },
+ {
+  "Sku": "26WMTK271001",
+  "Name": "Ethnic print T-shirt "
+ },
+ {
+  "Sku": "26WMTK285032",
+  "Name": "Still Life Print T-shirt "
+ },
+ {
+  "Sku": "26WMTK322000",
+  "Name": "Printed T-shirt "
+ },
+ {
+  "Sku": "26WWBW014105",
+  "Name": "Long asymmetrical blouse M. C. Lacroix "
+ },
+ {
+  "Sku": "26WWBW072000",
+  "Name": "Asymmetric Printed Blouse M. C. Lacroix "
+ },
+ {
+  "Sku": "26WWBW093016",
+  "Name": "Sheer Long Sleeve Blouse "
+ },
+ {
+  "Sku": "26WWBWX02000",
+  "Name": "Printed Short Sleeve Blouse "
+ },
+ {
+  "Sku": "26WWBWX62000",
+  "Name": "halter blouse with metallic details "
+ },
+ {
+  "Sku": "26WWCW105002",
+  "Name": "Long Pleated Shirt "
+ },
+ {
+  "Sku": "26WWCW111000",
+  "Name": "Printed Pocket Cotton Shirt "
+ },
+ {
+  "Sku": "26WWCWXC1000",
+  "Name": "floral print shirt "
+ },
+ {
+  "Sku": "26WWDD125008",
+  "Name": "Balloon jeans "
+ },
+ {
+  "Sku": "26WWDD165053",
+  "Name": "Culotte jeans with flowers "
+ },
+ {
+  "Sku": "26WWDD175053",
+  "Name": "Wide Leg Jeans "
+ },
+ {
+  "Sku": "26WWDD215053",
+  "Name": "Flare jeans "
+ },
+ {
+  "Sku": "26WWDDX65053",
+  "Name": "Printed Flare Jeans "
+ },
+ {
+  "Sku": "26WWDDXA5007",
+  "Name": "Wide Leg Jeans "
+ },
+ {
+  "Sku": "26WWDDXB1001",
+  "Name": "Embroidered balloon jeans "
+ },
+ {
+  "Sku": "26WWDDXC5008",
+  "Name": "Regular jeans "
+ },
+ {
+  "Sku": "26WWDDXE5053",
+  "Name": "Printed Straight Jeans "
+ },
+ {
+  "Sku": "26WWEDX15005",
+  "Name": "Printed Denim Jacket "
+ },
+ {
+  "Sku": "26WWEDX25053",
+  "Name": "Combined denim jacket "
+ },
+ {
+  "Sku": "26WWEDX75065",
+  "Name": "Printed Mickey™ Jacket "
+ },
+ {
+  "Sku": "26WWEW092000",
+  "Name": "Faux leather jacket "
+ },
+ {
+  "Sku": "26WWEW206044",
+  "Name": "Velvet coat with zippers "
+ },
+ {
+  "Sku": "26WWEW375000",
+  "Name": "Straight jacquard coat "
+ },
+ {
+  "Sku": "26WWEW462000",
+  "Name": "Structured blazer pin "
+ },
+ {
+  "Sku": "26WWFDX25053",
+  "Name": "combined denim midi skirt "
+ },
+ {
+  "Sku": "26WWFF034010",
+  "Name": "Long Printed Skirt "
+ },
+ {
+  "Sku": "26WWFKX82006",
+  "Name": "Asymmetric Knit Skirt "
+ },
+ {
+  "Sku": "26WWJF263004",
+  "Name": "Fine knit sweater Gradient Effect "
+ },
+ {
+  "Sku": "26WWJF272000",
+  "Name": "Knit fur jacket "
+ },
+ {
+  "Sku": "26WWJF378018",
+  "Name": "Fine knit printed sweater "
+ },
+ {
+  "Sku": "26WWJFXI1001",
+  "Name": "Floral knit jacket "
+ },
+ {
+  "Sku": "26WWJFXK1001",
+  "Name": "Printed sweater "
+ },
+ {
+  "Sku": "26WWJFXK2000",
+  "Name": "Floral Jacquard Sweater "
+ },
+ {
+  "Sku": "26WWPK082000",
+  "Name": "Ottolinger flare pants "
+ },
+ {
+  "Sku": "26WWPW106008",
+  "Name": "Cotton Jogger Pants with Pockets "
+ },
+ {
+  "Sku": "26WWPWX42002",
+  "Name": "Cotton Cargo Pants "
+ },
+ {
+  "Sku": "26WWPWXA6000",
+  "Name": "Satin cargo pants "
+ },
+ {
+  "Sku": "26WWPWXD2000",
+  "Name": "Straight Cotton Trousers "
+ },
+ {
+  "Sku": "26WWPWXE2058",
+  "Name": "Long Checkered Pants "
+ },
+ {
+  "Sku": "26WWPWXK2000",
+  "Name": "balloon pants with metallic details "
+ },
+ {
+  "Sku": "26WWSK112000",
+  "Name": "Mickey™ sweatshirt "
+ },
+ {
+  "Sku": "26WWSKX42000",
+  "Name": "puff sleeve jacket "
+ },
+ {
+  "Sku": "26WWSKX82002",
+  "Name": "sparkly zip-up sweatshirt "
+ },
+ {
+  "Sku": "26WWSKX92000",
+  "Name": "printed zip-up sweatshirt "
+ },
+ {
+  "Sku": "26WWTK025022",
+  "Name": "Printed tulle T-shirt M. C. Lacroix "
+ },
+ {
+  "Sku": "26WWTK069019",
+  "Name": "Printed T-shirt M. C. Lacroix "
+ },
+ {
+  "Sku": "26WWTK355011",
+  "Name": "Printed Cotton T-shirt "
+ },
+ {
+  "Sku": "26WWTK402000",
+  "Name": "Floral printed T-shirt "
+ },
+ {
+  "Sku": "26WWTK481000",
+  "Name": "Floral Print Cotton T-shirt "
+ },
+ {
+  "Sku": "26WWTK502000",
+  "Name": "Floral Print T-Shirt "
+ },
+ {
+  "Sku": "26WWTK603048",
+  "Name": "Printed T-shirt M. C. Lacroix "
+ },
+ {
+  "Sku": "26WWTKX11000",
+  "Name": "Sleeveless Cotton T-shirt "
+ },
+ {
+  "Sku": "26WWTKXD2000",
+  "Name": "Printed Cotton T-shirt "
+ },
+ {
+  "Sku": "26WWTKXO2050",
+  "Name": "Flocked T-shirt "
+ },
+ {
+  "Sku": "26WWTKY75092",
+  "Name": "Printed Flocked Top "
+ },
+ {
+  "Sku": "26WWTKYI2007",
+  "Name": "printed horse T-shirt "
+ },
+ {
+  "Sku": "26WWTKYL6038",
+  "Name": "flocked printed top "
+ },
+ {
+  "Sku": "26WWTKYM5002",
+  "Name": "Flocked strappy top "
+ },
+ {
+  "Sku": "26WWTKYM6035",
+  "Name": "Flocked strappy top "
+ },
+ {
+  "Sku": "26WWTKYU2000",
+  "Name": "halter t-shirt with flocked rhinestones "
+ },
+ {
+  "Sku": "26WWVF032000",
+  "Name": "Knit Dress With Long Sleeves "
+ },
+ {
+  "Sku": "26WWVF033029",
+  "Name": "Shimmering knit midi dress "
+ },
+ {
+  "Sku": "26WWVK102000",
+  "Name": "Long Sleeve Midi Dress M. C. Lacroix "
+ },
+ {
+  "Sku": "26WWVK203041",
+  "Name": "Short asymmetrical flocked dress "
+ },
+ {
+  "Sku": "26WWVK444000",
+  "Name": "Asymmetric Sleeveless Dress "
+ },
+ {
+  "Sku": "26WWVKXS2000",
+  "Name": "Combined midi dress "
+ },
+ {
+  "Sku": "26WWVKY32000",
+  "Name": "midi lace dress "
+ },
+ {
+  "Sku": "26WWVKY74007",
+  "Name": "wrap dress with V-neck "
+ },
+ {
+  "Sku": "26WWVW344076",
+  "Name": "Printed short dress "
+ },
+ {
+  "Sku": "27SAXPA82000",
+  "Name": "large crossbody bag with leather effect "
+ },
+ {
+  "Sku": "27SGJF013112",
+  "Name": "textured faux leather sweater "
+ },
+ {
+  "Sku": "27SGSK012002",
+  "Name": "Minnie Mouse cotton sweatshirt Disney™ "
+ },
+ {
+  "Sku": "27SGTK011001",
+  "Name": "Printed tulle T-shirt "
+ },
+ {
+  "Sku": "27SGVK022000",
+  "Name": "printed velvet dress "
+ },
+ {
+  "Sku": "27SMCW025031",
+  "Name": "long-sleeve shirt with ethnic details "
+ },
+ {
+  "Sku": "27SMCW041001",
+  "Name": "mandala print shirt "
+ },
+ {
+  "Sku": "27SMCW077002",
+  "Name": "long-sleeved striped shirt "
+ },
+ {
+  "Sku": "27SMCW091000",
+  "Name": "long-sleeve shirt with ethnic details "
+ },
+ {
+  "Sku": "27SMCW115066",
+  "Name": "PRINTED LONG SLEEVE SHIRT "
+ },
+ {
+  "Sku": "27SMDD015000",
+  "Name": "PRINTED JEANS "
+ },
+ {
+  "Sku": "27SMDD065038",
+  "Name": "long embroidered jeans "
+ },
+ {
+  "Sku": "27SMDD075007",
+  "Name": "long printed denim trousers "
+ },
+ {
+  "Sku": "27SMEW015000",
+  "Name": "embroidered details wool coat "
+ },
+ {
+  "Sku": "27SMJF015000",
+  "Name": "Chunky knit jacquard jacket "
+ },
+ {
+  "Sku": "27SMJF043002",
+  "Name": "gradient knit sweater "
+ },
+ {
+  "Sku": "27SMPW036000",
+  "Name": "long trousers with printed details "
+ },
+ {
+  "Sku": "27SMSK012009",
+  "Name": "patchwork hooded sweatshirt "
+ },
+ {
+  "Sku": "27SMSK109024",
+  "Name": "graphic print zip sweatshirt "
+ },
+ {
+  "Sku": "27SMTK061001",
+  "Name": "Printed Short Sleeve T-Shirt "
+ },
+ {
+  "Sku": "27SMTK113008",
+  "Name": "printed long sleeve tie-dye T-shirt "
+ },
+ {
+  "Sku": "27SMTK142008",
+  "Name": "long-sleeve cotton T-shirt "
+ },
+ {
+  "Sku": "27SMTK152000",
+  "Name": "short-sleeve T-shirt with graphic print "
+ },
+ {
+  "Sku": "27SMTK169025",
+  "Name": "collage print T-shirt "
+ },
+ {
+  "Sku": "27SMTK193092",
+  "Name": "Printed Long Sleeve T-shirt "
+ },
+ {
+  "Sku": "27SMTK201000",
+  "Name": "Printed Long Sleeve T-shirt "
+ },
+ {
+  "Sku": "27SMTK215032",
+  "Name": "long-sleeve heart t-shirt "
+ },
+ {
+  "Sku": "27SMTK243026",
+  "Name": "long-sleeve cotton T-shirt "
+ },
+ {
+  "Sku": "27SWCW145008",
+  "Name": "regular lyocell shirt with embroideries "
+ },
+ {
+  "Sku": "27SWDDX05053",
+  "Name": "Printed Flare Jeans "
+ },
+ {
+  "Sku": "27SWED035008",
+  "Name": "regular printed denim trench coat "
+ },
+ {
+  "Sku": "27SWEW093046",
+  "Name": "regular patchwork cotton jacket "
+ },
+ {
+  "Sku": "27SWEWX61000",
+  "Name": "regular printed wool coat "
+ },
+ {
+  "Sku": "27SWEWXF4002",
+  "Name": "long wool vest "
+ },
+ {
+  "Sku": "27SWEWXL2000",
+  "Name": "regular wool coat "
+ },
+ {
+  "Sku": "27SWFW162000",
+  "Name": "asymmetric lyocell midi skirt "
+ },
+ {
+  "Sku": "27SWFWX14006",
+  "Name": "long jacquard skirt "
+ },
+ {
+  "Sku": "27SWPWX24006",
+  "Name": "lyocell baggy pants "
+ },
+ {
+  "Sku": "27SWTK391014",
+  "Name": "long sleeve collage t-shirt "
+ },
+ {
+  "Sku": "27SWTK511003",
+  "Name": "printed patchwork strap top "
+ },
+ {
+  "Sku": "27SWVW345117",
+  "Name": "Printed Midi Dress "
+ }
+]
